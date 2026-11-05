@@ -1,0 +1,16 @@
+{
+  "name": "close-agent-panel",
+  "displayName": "Close Agent Panel",
+  "description": "Closes Cursor's right-hand agent panel the first time a workspace opens.",
+  "version": "0.0.1",
+  "publisher": "rickkoh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rickkoh/dotfiles.git",
+    "directory": "cursor/close-agent-panel"
+  },
+  "engines": { "vscode": "^1.85.0" },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js"
+}
