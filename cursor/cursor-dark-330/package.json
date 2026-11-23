@@ -1,0 +1,23 @@
+{
+  "name": "cursor-dark-330",
+  "displayName": "Cursor Dark (3.30)",
+  "description": "Cursor Dark exactly as it shipped in Cursor 3.30, before the 3.31 palette change.",
+  "version": "0.0.1",
+  "publisher": "rickkoh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rickkoh/dotfiles.git",
+    "directory": "cursor/cursor-dark-330"
+  },
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Cursor Dark (3.30)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cursor-dark-color-theme.json"
+      }
+    ]
+  }
+}
