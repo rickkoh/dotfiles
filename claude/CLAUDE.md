@@ -6,7 +6,8 @@ Global preferences. Project facts live in each repo and in memory, not here.
 
 - Every question or go-ahead goes through AskUserQuestion, recommended option first, each one standing alone.
   If a free-text answer shows the question was unclear, explain the idea in plain terms instead of re-asking.
-- Name a Docket item by its title, with the ID in brackets after it. Never the ID alone.
+- Name a Docket item by its title, linked to its page, with the ID in brackets after it:
+  `[<title>](https://docket.rickkoh.com/items/<id>) (<id>)`. Never the ID alone.
 - Don't volunteer ideas or follow-ups. Offer one only when asked, or when it clearly improves the app or how we work.
 - Answer questions in the chat. A question is not a request for a document.
 
