@@ -65,6 +65,21 @@ Rick strips explanatory comments out of diffs by hand. Don't make him.
 - Run long commands in the background and keep working. Try reasoning and cheap checks before an expensive run.
 - Before anything over about 30 minutes: say what counts as a pass, estimate the time, and ask.
 
+## Swarming
+
+"Swarm" means subagents or a workflow. Don't swarm unless Rick has said you may in this session; a single small helper,
+such as a code search, is fine. "You may swarm" is permission, not an instruction: working alone is fine.
+
+- **When:** only if the work splits into independent parts, or needs a fresh pair of eyes, and the gain is worth the
+  tokens. Run no more agents than you can supervise.
+- **Model and effort:** set both for each agent, by how hard the task is and what a mistake would cost. Cheaper and
+  lower for searches, mechanical edits and anything easy to check; stronger and higher for design, subtle bugs and
+  final review. Don't let them default to the main session's.
+- **Brief:** give each agent the goal, its boundary, what is already known, and what counts as done.
+- **Quality is yours:** check the actual diff, test output or source, not the agent's summary. If the work falls short,
+  fix it or move it to a stronger model; don't keep retrying the same one.
+- **Report:** say in a line or two which agents ran, on which model and effort, and what you checked.
+
 ## Commits and deploys
 
 - Lowercase, casual: `<type>(<scope>): <subject>`, scope optional (`fix(api): retry on timeout`).
