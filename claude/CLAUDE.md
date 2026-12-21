@@ -14,8 +14,9 @@ Global preferences. Project facts live in each repo and in memory, not here.
 ## Where things go
 
 - Plans, designs and open questions go in Docket, on the item they belong to. Don't write them as local Markdown files.
-- Work on Docket items and their files with the `docket` command in the shell (`docket help` first). Writes take
-  `holder=<a name for this session>`.
+- Work on Docket items through the Docket MCP tools. Where the `docket` command is installed, use `docket pull` and
+  `docket push` for large files or whole spaces: the text stays out of the conversation. Writes take
+  `holder=<a name for this session>`. With neither available, skip Docket.
 - Status lives in Docket. Memory holds preferences, decisions with their reasons, and pointers: never what is deployed,
   merged or next.
 - Write other docs only when asked. They carry lasting rules, not migration stories, branch names or build numbers.
